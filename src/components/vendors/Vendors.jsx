@@ -81,11 +81,11 @@ const Vendors = () => {
             <a
               href="https://form.jotform.com/222684960721157"
               target="_blank"
-              class="btn btn-primary btn-sm rounded-pill mt-5 disabled"
+              class="btn btn-primary btn-sm rounded-pill mt-5"
             >
               Merchandise
             </a>
-            <span class="text-danger sold-out">SOLD OUT</span>
+            {/* <span class="text-danger sold-out">SOLD OUT</span> */}
           </li>
           <li style={{ position: "relative" }}>
             <a
